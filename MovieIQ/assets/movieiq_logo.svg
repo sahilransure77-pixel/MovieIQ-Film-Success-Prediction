@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" fill="none">
+  <rect x="2" y="6" width="44" height="44" rx="10" fill="#111827" stroke="#374151" stroke-width="1.5"/>
+  <rect x="11" y="31" width="6" height="11" rx="1.5" fill="#64748B"/>
+  <rect x="21" y="23" width="6" height="19" rx="1.5" fill="#D97706"/>
+  <rect x="31" y="15" width="6" height="27" rx="1.5" fill="#F59E0B"/>
+  <path d="M12 24L22 17L34 12" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="34" cy="12" r="2.5" fill="#FCD34D"/>
+  <text x="58" y="29" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.02em">MovieIQ</text>
+  <text x="58" y="44" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.06em">FILM SUCCESS ANALYTICS</text>
+</svg>

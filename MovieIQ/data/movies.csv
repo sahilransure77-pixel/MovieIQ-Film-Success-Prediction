@@ -1,0 +1,526 @@
+budget,revenue,popularity,runtime,vote_average,title,genres
+47070000,134040000,38.0,140,6.6,The Crimson Crown,"Action, Horror, Family"
+3650000,1760000,28.81,96,6.6,The Dark Rhythm,Documentary
+78220000,159740000,53.86,129,6.9,Endless Monarch,Science Fiction
+18750000,64370000,36.24,98,5.1,Last Protocol,"Comedy, Drama"
+112860000,66460000,66.63,121,6.1,The Velvet Mirage,"Science Fiction, Comedy"
+13210000,16200000,37.89,108,6.0,Distant Requiem,"Mystery, Drama"
+93200000,232140000,61.62,121,6.8,The Wicked Crown,"Science Fiction, Thriller, Drama"
+23900000,9290000,27.18,110,5.1,The High Orbit,Thriller
+55050000,48260000,54.2,87,6.9,Glass Requiem,Drama
+36630000,14780000,46.39,111,6.7,Silver Shadow,Comedy
+25670000,6670000,56.59,105,7.3,The Restless Drifter,"Comedy, Adventure"
+51330000,97800000,63.01,89,6.9,Broken Mirage,Thriller
+17920000,58890000,45.31,94,7.1,The Blue Solstice,"Crime, Documentary, Drama"
+75630000,33830000,37.6,132,6.9,Distant Orbit,"Thriller, Romance"
+81420000,348710000,91.87,132,8.3,Blue Mirage,"Adventure, Crime"
+44540000,35850000,43.12,87,5.4,Parallel Witness,"Action, Crime"
+31510000,13320000,52.51,121,6.8,Third Harbor,"Family, Action"
+15900000,10830000,22.13,115,5.4,Amber Mirage: Part II,Thriller
+34470000,42140000,53.7,126,7.5,Bright Valley,"Science Fiction, Thriller"
+20090000,66400000,26.49,144,5.2,Hollow Current,Fantasy
+22630000,5750000,41.42,102,6.8,Fallen Shadow,Drama
+28750000,145170000,74.63,112,7.2,The Hollow Threshold,"Adventure, Thriller, Animation"
+36500000,135990000,51.83,126,5.8,Velvet Empire,Action
+54320000,35330000,48.26,118,6.4,Wicked Solstice,"Science Fiction, Drama"
+3090000,1430000,34.06,122,6.7,The Wicked Witness,Documentary
+9220000,14310000,37.84,111,6.3,The Hollow Bridge,Mystery
+49910000,5990000,57.62,121,7.0,Wicked Verdict,Action
+107250000,297450000,74.58,127,7.4,The Obsidian Paradox,Action
+43860000,32570000,57.66,,7.1,Dark Alliance,"Fantasy, Drama"
+15790000,23540000,28.83,77,5.4,The Neon Kingdom,"Comedy, Action"
+70450000,174220000,39.38,106,6.7,Final Protocol,"Fantasy, Adventure"
+9060000,14360000,23.63,118,6.6,Frozen District,"Crime, Drama"
+51660000,35760000,48.41,114,6.2,The Velvet Circuit,"Action, Adventure"
+247620000,607480000,95.62,141,5.9,Parallel Bridge,Adventure
+18900000,72290000,30.56,98,7.1,Paper Vanguard,Comedy
+2060000,910000,39.82,92,6.0,Shadow Chronicle: Origins,"Thriller, Animation"
+22820000,37260000,52.0,138,7.3,Third Tempest,"Crime, Action"
+2590000,12120000,5.56,86,6.2,Glass Voyage,"Documentary, Comedy"
+35850000,13360000,50.66,118,6.8,The Sacred Voyage,"Thriller, Action"
+33570000,21240000,24.0,93,7.4,Broken Cipher,"Drama, Comedy"
+68530000,142430000,49.12,128,7.7,The Distant Rhythm,"Science Fiction, Fantasy, Mystery"
+102300000,50370000,31.13,121,4.9,Crimson Paradox,"Comedy, Fantasy"
+40910000,10380000,39.4,120,7.0,Solar District,"Drama, Crime, Family"
+9030000,22890000,12.61,125,7.0,Restless Valley,"Romance, Drama"
+97480000,236220000,55.35,116,6.3,Crimson Voyage: Descent,Fantasy
+12300000,8090000,36.83,91,7.0,Electric Signal,"Horror, Mystery"
+54020000,18630000,28.99,128,5.1,Silent Passage,"Romance, Crime"
+22100000,14700000,14.47,120,6.5,Wicked Legacy,Romance
+16510000,1980000,18.46,123,6.7,The Final Threshold,"Mystery, Drama, Action"
+33600000,17020000,53.31,103,6.9,The Third Current,"Comedy, Drama"
+0,21610000,34.73,78,6.8,The Parallel Cipher,Romance
+4910000,4610000,43.91,97,6.8,Silver Paradox,"Comedy, Fantasy"
+24920000,7480000,25.69,107,7.6,Hidden Empire,Mystery
+35630000,25340000,37.84,87,5.9,The Parallel Bridge,"Action, Animation"
+84020000,284940000,43.07,131,7.5,The Frozen Tempest,"Science Fiction, Thriller"
+32280000,3870000,53.36,105,7.2,Hidden Frontier: Rising,"Thriller, Drama"
+29760000,16390000,41.99,143,6.5,The Red Vanguard,Mystery
+19790000,39630000,9.03,119,6.5,Endless Verdict,Romance
+22010000,14800000,8.37,135,6.9,High Beacon,"Drama, Fantasy"
+62980000,31090000,25.17,114,6.3,Cold Threshold,Adventure
+78360000,190780000,45.23,136,6.7,Amber Harbor,Fantasy
+48340000,24380000,67.29,114,6.2,Deep Protocol,Action
+14450000,5710000,29.78,86,5.4,Broken Harbor,"Horror, Romance"
+115410000,84690000,43.06,94,5.9,Lost Legacy,"Romance, Crime"
+36390000,83440000,49.86,97,6.1,Midnight Ashes,"Romance, Family"
+11430000,31950000,15.52,109,5.6,Broken Empire,"Comedy, Mystery"
+8240000,4550000,13.55,106,6.7,The Parallel Echo,"Documentary, Action"
+26960000,49410000,50.74,102,5.6,Broken Ashes,"Thriller, Comedy"
+47870000,103330000,63.31,109,6.9,Last Rhythm,"Science Fiction, Mystery"
+4590000,3730000,21.16,82,6.9,Last Canyon,"Documentary, Comedy"
+14840000,47340000,42.54,117,7.7,Endless Drifter,"Drama, Fantasy, Science Fiction"
+4170000,1230000,3.53,96,5.2,The Deep Echo,"Horror, Documentary"
+20170000,38230000,49.5,143,6.8,Emerald Crown,Drama
+33640000,46660000,59.24,115,8.0,Final Harbor,Adventure
+39280000,19180000,19.31,99,5.9,The Parallel District,"Comedy, Animation, Thriller"
+0,60630000,76.75,126,6.4,Fallen Signal,Adventure
+16310000,8270000,66.62,91,7.7,High Empire,Mystery
+48910000,154240000,48.68,99,6.4,Iron Solstice,"Animation, Comedy"
+216270000,467030000,84.79,117,5.8,High Requiem,Adventure
+22190000,21080000,37.71,102,5.9,Amber Protocol,Thriller
+65080000,175220000,63.71,120,6.6,Hidden Meridian,"Adventure, Crime, Romance"
+141420000,598380000,71.07,119,5.8,Silver Kingdom,"Action, Romance"
+18400000,12970000,31.45,116,5.5,Pale Orbit,"Thriller, Horror"
+28960000,17530000,39.06,97,6.3,Paper Verdict,"Action, Science Fiction"
+59430000,108400000,57.52,133,7.3,The Frozen Legacy,Science Fiction
+7080000,3190000,43.66,93,6.9,The Amber Current,"Thriller, Romance"
+10140000,19370000,33.84,139,8.1,Distant Meridian: Zero,
+27920000,16120000,13.21,95,5.1,Parallel Passage: Part II,"Thriller, Romance"
+14000000,21250000,51.62,99,6.8,The Obsidian Empire,"Comedy, Family, Adventure"
+31740000,15880000,35.08,139,5.5,Red Mirage,"Drama, Family, Science Fiction"
+13380000,6090000,21.42,89,6.0,Hollow Empire,"Romance, Thriller"
+7300000,4710000,25.08,104,7.3,Paper Winter,"Romance, Mystery, Crime"
+116620000,386470000,31.76,120,5.2,Endless Frontier,Adventure
+0,77150000,41.32,122,7.4,Quiet Verdict,"Thriller, Horror"
+193650000,379160000,79.19,134,5.6,Broken Circuit,Science Fiction
+24280000,60410000,43.16,118,5.6,Emerald Bridge,"Thriller, Fantasy"
+17450000,11450000,38.26,89,5.9,Quiet Kingdom,"Family, Documentary"
+12610000,6150000,15.4,86,5.9,Neon Harbor,Romance
+26780000,9240000,17.69,111,5.9,The Velvet Valley,"Mystery, Fantasy"
+42850000,74720000,50.21,96,6.5,Emerald Alliance,Adventure
+52650000,37180000,55.0,132,7.3,Fallen Paradox,"Fantasy, Adventure, Crime"
+0,38990000,42.05,127,6.7,High Vanguard,Fantasy
+6610000,4160000,24.56,126,6.5,Glass Mirage,"Thriller, Comedy"
+57920000,87670000,53.13,117,6.8,High Cipher,Animation
+9300000,30610000,31.24,117,6.3,Final Requiem: Zero,"Romance, Thriller, Documentary"
+8790000,2970000,2.1,95,7.0,The Endless Labyrinth,"Documentary, Drama"
+60930000,0,69.53,87,7.8,Parallel Ashes,"Animation, Science Fiction"
+54840000,30430000,49.67,126,7.4,The Frozen Vanguard,"Science Fiction, Comedy"
+49380000,58840000,69.57,113,6.8,Bright Circuit,Action
+12130000,21060000,21.3,107,7.5,The Crimson Labyrinth,Mystery
+59120000,56160000,40.07,115,6.1,Final Drifter,"Action, Comedy, Drama"
+48280000,143740000,47.89,132,6.1,Iron Kingdom,"Action, Comedy"
+114020000,312820000,90.66,96,8.1,Solar Winter,"Animation, Horror, Drama"
+32080000,10030000,13.59,133,6.2,Bright Meridian,Drama
+22050000,78900000,31.94,123,5.2,Pale Passage: Aftermath,"Thriller, Action, Romance"
+51050000,16170000,65.15,102,8.6,Final Kingdom,"Drama, Family"
+22340000,9650000,17.58,99,5.5,Electric Tempest,"Romance, Documentary"
+12440000,6600000,50.01,117,6.6,Third Frontier,Comedy
+5450000,2550000,21.7,119,6.3,The Quiet Winter,Crime
+33800000,15520000,41.52,74,5.8,Pale Threshold,Animation
+69260000,280460000,68.09,130,6.9,Distant Paradox,Adventure
+40750000,17450000,36.07,160,5.8,Pale Labyrinth,Fantasy
+30740000,17250000,32.31,117,6.9,High Harbor,"Crime, Comedy"
+6950000,3600000,32.99,74,7.5,Paper Harbor,"Comedy, Adventure"
+78880000,202380000,77.63,137,7.0,The Distant Cipher,"Adventure, Thriller"
+62170000,0,61.72,85,7.5,Fallen Solstice,"Animation, Drama, Comedy"
+160450000,97950000,69.87,116,7.2,Shattered Bridge,Action
+33870000,32180000,25.73,86,5.0,Hidden Alliance,Family
+64860000,52190000,55.07,114,5.9,The Pale Signal,Fantasy
+158400000,94600000,74.03,86,7.0,Midnight Paradox,Science Fiction
+8240000,3660000,33.58,112,6.4,The Obsidian Current,Drama
+155560000,20950000,35.9,124,5.6,Distant Kingdom,"Crime, Romance"
+78770000,29700000,50.6,129,7.1,Electric Kingdom,"Drama, Crime"
+39530000,30190000,30.95,129,6.8,The Sacred Beacon,Crime
+148710000,105020000,45.59,123,5.7,Sacred Chronicle,"Science Fiction, Animation"
+69860000,164290000,61.22,140,7.6,Frozen Valley,"Action, Adventure"
+50040000,39770000,47.07,110,6.3,Amber Beacon,"Science Fiction, Crime, Horror"
+37460000,64850000,61.69,113,6.4,The Restless Harbor,"Action, Drama"
+260000000,183880000,95.95,135,7.0,Midnight Tempest,"Science Fiction, Comedy"
+36410000,25940000,43.86,93,6.8,Golden Echo: Reckoning,"Comedy, Action"
+17990000,23490000,49.77,115,6.5,Deep Kingdom,"Action, Crime"
+25640000,20300000,62.7,116,6.6,The Silver Protocol,"Thriller, Adventure"
+34590000,14340000,11.05,85,,Crimson Paradox: Reckoning,"Comedy, Science Fiction"
+2290000,0,22.45,86,7.2,The Obsidian Monarch,"Documentary, Horror, Science Fiction"
+65240000,224400000,47.77,119,7.6,High Requiem: Chronicles,"Drama, Comedy"
+143650000,267920000,61.62,145,6.1,Last Frontier,Science Fiction
+29220000,76130000,49.23,115,7.4,The Red Paradox,"Thriller, Romance, Drama"
+59080000,208250000,51.45,132,6.8,Hollow Horizon,"Science Fiction, Fantasy"
+6900000,8080000,38.68,138,6.3,The Red Voyage,"Drama, Science Fiction"
+21620000,9760000,12.23,116,5.4,Shattered Threshold,Romance
+74190000,49560000,55.7,134,7.6,Solar Empire,"Science Fiction, Action, Drama"
+71080000,104940000,44.74,110,5.8,The Shadow Meridian,"Action, Animation"
+15940000,14470000,15.85,99,7.1,The Shadow District,"Comedy, Science Fiction"
+16640000,19620000,25.15,74,5.4,Obsidian Solstice,"Horror, Romance"
+63210000,134980000,51.57,125,6.4,Lost Alliance,"Crime, Mystery, Horror"
+77620000,39990000,65.09,127,6.2,Shattered Shadow,Adventure
+90640000,24600000,34.7,152,6.4,Lost Ashes,Fantasy
+47950000,34580000,41.3,122,4.6,Glass Beacon,Comedy
+33330000,68050000,54.22,123,6.4,Pale Kingdom,Action
+26740000,9720000,8.21,110,6.1,Blue Horizon,Thriller
+108550000,171730000,69.6,114,5.9,The Restless Chronicle,"Science Fiction, Comedy"
+43830000,103790000,36.87,127,6.1,The Lost Crown,"Thriller, Comedy"
+9050000,7370000,12.3,143,6.0,Pale Frontier: Theory,"Drama, Animation"
+5300000,1480000,16.9,89,6.4,The Endless Horizon,"Comedy, Documentary, Drama"
+78920000,241790000,45.23,118,5.9,Restless Current,"Fantasy, Horror"
+30640000,71490000,62.17,113,7.0,Hollow Rhythm,Crime
+1200000,390000,25.42,107,7.5,The Glass Kingdom,"Documentary, Drama"
+11800000,7410000,25.45,98,7.1,High Circuit,"Drama, Comedy"
+23750000,2850000,15.09,106,5.9,High Meridian,"Drama, Comedy"
+53260000,199590000,51.68,93,6.6,Neon Solstice: Theory,"Comedy, Drama"
+9500000,2860000,47.06,111,6.0,Quiet Canyon,"Drama, Family"
+74220000,112360000,62.93,131,8.3,The Endless Echo,Science Fiction
+33160000,20530000,2.1,107,4.9,The Parallel Threshold,"Comedy, Thriller, Romance"
+12020000,30290000,29.21,106,6.0,The Midnight Requiem,"Drama, Family"
+77500000,228940000,24.37,100,6.7,Cold Shadow,"Family, Horror"
+53580000,175260000,43.59,140,5.2,The Broken Frontier,"Fantasy, Thriller, Adventure"
+6730000,23980000,36.55,96,6.2,Golden Meridian,"Romance, Comedy"
+8160000,1380000,55.25,105,5.6,The Quiet Crown,Horror
+6100000,4460000,34.7,113,6.9,Sacred Frontier,"Drama, Adventure"
+12470000,5100000,19.43,83,7.6,The Blue Winter,"Drama, Action, Fantasy"
+53750000,30820000,33.67,114,6.6,Emerald Harbor,Drama
+25030000,37820000,28.48,96,5.9,Paper District,Horror
+11060000,22450000,37.81,74,6.2,Shadow Alliance,Horror
+23950000,18500000,7.0,98,5.4,Parallel Solstice,"Comedy, Adventure"
+5740000,3570000,31.69,86,5.4,High Paradox,"Horror, Thriller, Animation"
+18570000,9900000,26.44,93,5.1,The Deep Labyrinth,"Comedy, Animation"
+13190000,11950000,60.17,137,6.7,The Electric Voyage,"Adventure, Action, Drama"
+17690000,7110000,28.88,107,5.5,Crimson Horizon,Horror
+19610000,64580000,50.09,102,5.2,The Parallel Rhythm,Thriller
+50150000,26980000,62.55,118,6.9,Fallen Horizon,"Science Fiction, Fantasy"
+6910000,4110000,36.22,125,5.3,Golden Frontier,Crime
+24970000,49700000,36.11,132,5.9,The Electric Winter,"Mystery, Romance"
+16560000,5160000,42.64,115,5.6,Endless Legacy: Protocol,"Horror, Drama, Action"
+44860000,32810000,29.26,74,5.9,Pale Monarch,Comedy
+15180000,4590000,21.5,101,6.3,Paper Paradox,"Thriller, Drama, Horror"
+7470000,28270000,49.92,97,7.1,Red Empire,Horror
+1940000,3430000,40.06,84,8.0,Cold Legacy,Documentary
+3190000,1810000,2.1,107,4.7,Last Signal,"Documentary, Drama, Romance"
+27450000,12350000,55.8,129,6.5,Obsidian Circuit,Adventure
+16480000,11140000,31.76,116,7.1,The High Harbor,"Drama, Thriller"
+13940000,10960000,27.33,125,7.6,The Golden Legacy,Drama
+14350000,8460000,48.21,91,8.6,Solar Solstice,"Documentary, Adventure, Horror"
+24990000,18840000,70.52,100,7.8,Broken Horizon,"Adventure, Documentary"
+30370000,92810000,12.99,115,5.9,Emerald Voyage,"Drama, Action"
+37850000,47860000,57.91,115,6.9,The Cold Crown,Action
+26650000,11200000,33.64,117,5.1,Final Signal,"Action, Science Fiction, Family"
+28700000,20900000,24.97,132,6.6,Broken Rhythm: Zero,Science Fiction
+40480000,13770000,54.13,129,7.4,The Lost Empire,"Drama, Adventure"
+13700000,29860000,36.94,113,7.2,Paper Beacon,Drama
+15280000,10870000,34.98,102,6.7,Electric Solstice,"Thriller, Fantasy, Documentary"
+43550000,14950000,20.08,115,5.5,High Passage,Romance
+5980000,11570000,32.35,111,6.7,The Restless Canyon,Drama
+24850000,9000000,48.84,104,5.6,The Last Harbor,"Horror, Drama"
+88390000,446270000,76.04,138,7.9,The Final Echo,Fantasy
+30700000,16930000,24.03,135,7.7,Quiet Orbit: Reckoning,"Romance, Mystery"
+21540000,2580000,36.31,109,7.0,Electric Passage,Comedy
+16630000,9460000,29.92,98,5.2,Endless Solstice,"Romance, Family"
+34540000,19110000,51.49,110,6.4,Bright Labyrinth: Origins,"Family, Crime"
+52320000,25120000,56.09,100,6.2,Sacred Drifter: Reloaded,Action
+14350000,8860000,41.42,111,6.3,The Amber Protocol,Crime
+41160000,25200000,28.24,107,7.1,Dark Cipher,"Drama, Horror"
+32400000,96380000,36.24,108,6.1,High Mirage,"Action, Comedy"
+3880000,1480000,33.65,113,7.5,The Silver Kingdom,"Thriller, Fantasy, Documentary"
+130540000,409800000,82.41,84,6.6,Lost Beacon: Unbound,"Animation, Horror"
+74880000,220340000,30.9,134,7.2,The Hollow Rhythm,Drama
+14740000,6310000,45.76,149,7.4,Amber Mirage,Comedy
+22030000,2640000,24.36,106,7.2,Silent Chronicle,"Crime, Mystery"
+22570000,29170000,38.55,116,8.9,Wild Labyrinth: Zero,"Comedy, Mystery"
+14680000,8460000,27.18,107,6.4,Cold Crown: Rising,Documentary
+36230000,98180000,71.97,110,6.9,Pale Horizon,"Family, Thriller"
+25610000,5720000,20.67,99,5.3,Glass Bridge,"Thriller, Animation"
+7460000,18490000,33.26,99,6.9,Blue Witness,"Comedy, Mystery"
+30110000,114090000,31.55,120,7.7,Paper Kingdom,"Drama, Documentary"
+88540000,10620000,44.81,103,5.9,Golden Beacon,"Action, Fantasy, Thriller"
+58790000,33010000,32.83,150,4.9,Amber Winter,"Romance, Horror, Animation"
+13340000,4890000,40.61,91,6.5,High Legacy,"Romance, Horror"
+45880000,36030000,44.27,99,6.5,Golden Canyon,"Action, Fantasy"
+30240000,25580000,18.19,143,7.2,High Labyrinth,"Crime, Action, Adventure"
+39180000,26220000,33.5,82,5.9,The Wild Circuit,"Horror, Mystery"
+30570000,68460000,49.0,139,7.2,Last Labyrinth,"Action, Romance"
+28800000,17060000,50.17,105,6.4,The Cold Threshold,"Adventure, Horror, Fantasy"
+13560000,12880000,32.28,131,6.5,Frozen Horizon,"Drama, Documentary"
+64600000,137650000,72.37,127,7.1,Parallel Mirage,"Adventure, Fantasy"
+19490000,12680000,38.31,126,7.0,Golden Shadow: Protocol,Romance
+10480000,4290000,27.52,85,5.6,The Shadow Beacon,Horror
+115680000,67810000,78.38,105,6.6,Wicked Mirage,"Animation, Romance, Family"
+74450000,97210000,80.12,116,6.6,Emerald Passage,Science Fiction
+111190000,74780000,66.24,149,6.1,Blue Protocol,"Adventure, Animation"
+6790000,5270000,17.05,95,6.3,Red Crown: Protocol,"Comedy, Thriller"
+60070000,7210000,36.4,105,6.9,The Blue Monarch,"Animation, Comedy, Science Fiction"
+35670000,31910000,40.07,93,7.5,Obsidian Orbit,Comedy
+4250000,2920000,2.8,91,6.2,Cold Alliance,"Horror, Mystery"
+4320000,2800000,45.84,102,6.0,Iron Shadow,Horror
+11870000,5830000,61.22,99,7.5,The Red Beacon,"Action, Crime"
+5540000,13410000,31.82,126,6.9,Distant Frontier,"Comedy, Thriller"
+64290000,42550000,65.65,138,7.4,Distant Winter,Science Fiction
+99080000,283130000,79.77,117,6.0,The Shadow Bridge,Science Fiction
+38820000,28390000,72.0,128,7.6,Endless Vanguard,"Science Fiction, Comedy"
+24530000,10370000,15.06,115,6.5,Red Witness,Romance
+34500000,19560000,46.91,133,6.7,Cold Empire,Thriller
+57280000,26080000,8.95,132,6.7,The Pale Voyage,Comedy
+27580000,39730000,43.28,76,7.9,Emerald Legacy,"Comedy, Action"
+44040000,110420000,54.99,98,7.9,Paper Horizon,"Adventure, Drama, Crime"
+31160000,7220000,27.61,111,5.1,Shattered Signal,"Action, Fantasy, Romance"
+38560000,16150000,36.09,77,6.0,The Third Monarch,"Comedy, Action"
+34340000,32110000,25.26,106,6.5,Obsidian Alliance,"Drama, Action, Crime"
+6980000,13810000,43.94,109,6.2,Distant Threshold: Part II,"Comedy, Action, Crime"
+10630000,6300000,19.17,109,6.0,Wicked Passage,Thriller
+11020000,6200000,22.58,142,8.2,The Distant Requiem,Crime
+93050000,297510000,46.24,124,7.6,Silver Vanguard,Mystery
+34230000,17810000,13.08,92,5.0,Hidden Rhythm,"Drama, Comedy, Horror"
+7820000,4140000,64.66,92,5.1,The Lost Verdict,"Horror, Documentary, Romance"
+38250000,53200000,73.61,98,6.9,The Third Signal,Fantasy
+5800000,840000,17.84,74,6.2,High Tempest,"Horror, Drama"
+52160000,46340000,21.61,124,5.1,Parallel Beacon: Theory,Drama
+20070000,8760000,44.59,115,7.0,Solar Legacy,"Thriller, Comedy"
+27800000,17230000,32.7,133,7.8,Wild Vanguard,Drama
+38020000,0,38.03,151,6.4,The Bright Valley,Fantasy
+37810000,17350000,41.77,97,7.2,The Dark Bridge,"Animation, Thriller"
+5000000,16670000,19.43,99,6.0,Parallel Valley,Horror
+51110000,232010000,86.28,123,8.3,The Shattered Harbor,"Action, Family"
+32810000,21370000,41.64,130,6.4,The Red Monarch,"Drama, Thriller"
+117760000,57360000,84.9,107,5.5,Pale Solstice,"Fantasy, Action"
+71300000,317360000,45.98,88,6.0,Hidden Signal: Reloaded,"Adventure, Animation"
+0,273810000,80.34,112,7.8,Blue Tempest,"Adventure, Action, Family"
+14880000,6840000,55.52,,7.1,Distant Rhythm,Action
+58690000,26900000,36.73,111,5.5,The Hidden Valley,"Drama, Family"
+40620000,15010000,30.13,143,6.7,Restless Legacy,"Romance, Family"
+27660000,54980000,55.23,107,8.2,Shattered Current,Animation
+13680000,17240000,60.77,98,5.4,Obsidian Legacy,Horror
+49640000,105000000,50.45,118,6.8,Velvet Signal,"Action, Family"
+39170000,18990000,28.53,106,,Endless Echo,"Romance, Thriller"
+24810000,20720000,35.32,126,6.1,Endless Current,"Drama, Horror, Comedy"
+7070000,3220000,2.96,74,5.5,Obsidian Alliance: Awakening,"Horror, Comedy"
+3640000,2280000,29.64,112,5.7,The Pale Beacon,"Drama, Horror"
+23900000,0,36.18,118,7.7,Wild Valley,"Crime, Comedy"
+24870000,16150000,42.93,125,5.4,Restless Voyage,"Mystery, Animation, Adventure"
+20160000,14480000,33.57,131,6.5,Wild Threshold: Reckoning,Drama
+55330000,93690000,43.9,145,6.4,The Velvet Monarch,Action
+47150000,106710000,56.95,172,5.3,Crimson Kingdom,"Adventure, Drama"
+49610000,122530000,50.26,99,6.8,Glass Meridian,Romance
+22530000,10920000,44.28,89,7.3,Dark Echo,"Thriller, Romance"
+21850000,10700000,61.02,118,7.0,Electric Alliance,Adventure
+7220000,17390000,39.04,94,5.8,The Paper Verdict,"Romance, Horror"
+114570000,318220000,66.35,104,7.2,The Electric Vanguard,Action
+31100000,45670000,20.34,87,7.4,Restless Threshold,Thriller
+34390000,14880000,40.87,133,7.3,Quiet Requiem,"Mystery, Fantasy"
+7380000,3700000,48.33,95,6.3,The Golden Protocol,"Horror, Adventure, Animation"
+47110000,41110000,21.06,108,5.1,Silent Paradox,"Comedy, Science Fiction, Adventure"
+107610000,434580000,91.95,,7.3,Endless Witness,"Action, Mystery"
+16230000,38920000,29.47,112,7.1,Shattered Kingdom: Origins,Drama
+17820000,49250000,38.64,91,6.2,Midnight Vanguard,Comedy
+79300000,14300000,44.54,84,7.1,High Rhythm,"Animation, Adventure"
+91800000,221140000,48.82,101,7.9,Shattered Labyrinth,"Drama, Science Fiction, Action"
+25910000,14120000,39.33,102,5.8,Restless Tempest: Unbound,"Adventure, Comedy, Crime"
+13720000,25240000,46.77,141,,The Quiet Mirage,Crime
+25470000,9730000,26.45,132,6.7,Golden Legacy,"Crime, Thriller, Adventure"
+44830000,58260000,61.24,130,7.3,Lost Mirage,"Action, Science Fiction"
+18520000,14460000,35.61,118,7.1,The Midnight Passage,"Drama, Action"
+78890000,204770000,44.35,103,7.5,The Final Kingdom,"Animation, Horror"
+29710000,18160000,35.39,113,5.6,Hidden Legacy,"Thriller, Mystery"
+111620000,385460000,70.23,116,7.6,The Hidden Ashes,"Fantasy, Crime"
+98410000,278890000,75.57,137,6.3,Silver Echo,Science Fiction
+55680000,35390000,51.87,97,8.1,The Velvet Beacon,Mystery
+33560000,8030000,25.67,128,6.3,Endless Canyon,"Drama, Adventure"
+52260000,23480000,52.32,113,6.7,Frozen Vanguard,Drama
+9360000,37210000,75.51,99,7.5,Silver Labyrinth,"Action, Drama"
+89100000,51920000,51.15,127,6.2,Fallen Alliance: Returns,"Action, Thriller"
+260000000,245570000,95.92,117,7.3,Frozen Echo,"Action, Drama, Mystery"
+16780000,13530000,51.53,102,6.5,Quiet Witness,Comedy
+7120000,0,7.56,139,7.0,Hidden Winter,"Romance, Action, Horror"
+2240000,1270000,54.43,118,5.8,Endless Cipher,Comedy
+0,42180000,41.75,116,7.0,The Last Orbit,"Drama, Adventure"
+9590000,1150000,9.74,118,5.4,Glass Alliance,"Drama, Action, Horror"
+7380000,11910000,20.64,123,6.4,Electric Requiem,"Romance, Documentary"
+34860000,54840000,28.18,95,7.3,Midnight Protocol,"Drama, Comedy, Action"
+16590000,3460000,50.42,121,6.4,Hollow District,"Thriller, Documentary"
+113930000,87900000,42.73,114,5.6,The Iron Meridian,"Fantasy, Comedy"
+13060000,55280000,68.23,105,7.5,Paper Canyon,Action
+21330000,10510000,24.43,81,6.0,Solar Drifter,Family
+27890000,81260000,50.04,104,7.1,Wild Ashes,Thriller
+150420000,475280000,77.26,112,8.5,The Fallen Ashes,"Action, Fantasy, Drama"
+56880000,194970000,62.18,135,6.5,Neon Requiem,Adventure
+41610000,0,40.74,110,7.0,Solar Threshold,"Thriller, Adventure"
+33400000,105640000,43.45,123,5.5,Hidden Frontier,"Science Fiction, Romance"
+61160000,145050000,77.17,108,8.0,Broken Kingdom,"Animation, Thriller"
+4700000,2380000,25.98,75,6.7,Golden Vanguard,Documentary
+142380000,330480000,73.8,140,6.8,Cold Bridge,"Adventure, Science Fiction, Action"
+13530000,7890000,36.63,141,6.7,The Amber Kingdom,Drama
+38530000,57750000,70.32,118,7.1,Fallen Protocol: Part II,"Science Fiction, Comedy, Fantasy"
+19700000,35810000,22.13,79,6.3,Solar Meridian,"Horror, Science Fiction"
+42380000,7430000,19.44,127,6.1,The Broken Passage,Romance
+90480000,210220000,57.4,114,6.5,Red Legacy,"Adventure, Fantasy"
+25550000,10810000,35.81,105,6.8,Last Echo,"Crime, Science Fiction, Family"
+2240000,1480000,36.63,89,6.6,Iron Mirage: Rising,"Documentary, Adventure"
+17870000,13740000,34.39,105,7.4,High Current,"Romance, Drama"
+23940000,13920000,32.67,127,6.1,Shadow Winter,"Drama, Crime"
+22580000,41910000,24.51,97,6.0,Velvet Orbit,"Thriller, Mystery, Horror"
+6930000,3770000,23.14,106,5.7,Glass Rhythm: Zero,Mystery
+32720000,22020000,22.99,117,4.9,Dark Canyon,"Crime, Fantasy"
+64760000,192280000,54.76,146,6.6,Glass Drifter,"Drama, Horror, Comedy"
+56140000,23930000,60.31,131,6.0,Obsidian Threshold: Descent,"Fantasy, Drama, Horror"
+164460000,826100000,78.96,142,7.6,Third Mirage,Adventure
+9500000,5060000,25.69,123,6.8,The Midnight Tempest,"Drama, Comedy, Family"
+9610000,3750000,14.32,115,5.0,Silver Legacy,"Mystery, Horror"
+184700000,73950000,86.93,145,7.3,Broken Echo: Awakening,"Fantasy, Thriller, Horror"
+51580000,13040000,42.34,98,6.3,Third Crown,"Family, Thriller"
+95200000,48290000,68.37,114,6.4,Third Protocol,Science Fiction
+93090000,266280000,54.91,91,5.4,Restless Monarch,"Action, Fantasy"
+11160000,4770000,27.14,,4.9,Quiet Meridian,"Thriller, Science Fiction"
+2170000,1580000,10.13,92,6.1,Hollow Verdict: Descent,Documentary
+17240000,9170000,25.81,114,6.2,The Dark Frontier,"Comedy, Science Fiction"
+13520000,9410000,5.14,102,6.1,Dark Ashes,"Comedy, Horror, Science Fiction"
+13350000,2300000,40.72,99,5.6,Pale Vanguard,Horror
+117550000,273310000,58.32,107,6.7,Fallen Winter,"Adventure, Drama"
+20850000,7480000,19.79,124,6.2,The Dark Threshold,Mystery
+17070000,6170000,37.52,127,5.8,Wild Beacon,Romance
+6970000,2480000,21.24,95,5.1,Endless Bridge: Protocol,"Comedy, Drama"
+25380000,4290000,42.7,151,7.1,Shattered Vanguard,Drama
+26810000,68700000,65.03,102,6.2,The Red District,Action
+26000000,17300000,38.47,112,7.0,Parallel Passage,Fantasy
+111110000,57120000,59.98,107,5.7,Fallen Requiem,Action
+26220000,46660000,52.45,118,7.1,Midnight Cipher,"Animation, Romance"
+33370000,10740000,33.3,134,5.4,The Midnight Paradox,"Romance, Animation, Drama"
+37590000,27460000,29.32,87,5.1,Wild Protocol,Horror
+260000000,354580000,75.41,121,6.7,The Silver Labyrinth,Action
+16320000,9940000,30.82,134,5.3,Midnight Current,"Romance, Adventure, Mystery"
+10440000,5270000,44.79,92,5.1,The Hidden Chronicle,"Horror, Science Fiction"
+131760000,382870000,74.51,129,6.6,Sacred Verdict,"Science Fiction, Horror"
+52950000,35320000,65.87,86,5.9,The Last Winter,"Horror, Drama, Romance"
+31470000,18740000,52.72,131,7.7,Red Kingdom,Thriller
+29290000,23650000,40.13,119,5.9,Hollow Ashes,"Romance, Adventure"
+76990000,49120000,54.85,119,7.1,The Red Meridian,"Action, Comedy"
+31460000,25720000,22.16,118,6.6,The Hollow Canyon,"Drama, Thriller"
+45540000,26720000,55.64,112,7.0,Blue Legacy: Chronicles,Drama
+0,26710000,71.34,84,6.5,Blue Paradox,"Animation, Crime"
+91270000,43710000,38.68,105,8.5,Obsidian Paradox,"Thriller, Action"
+26960000,15610000,49.06,124,7.7,The Amber Verdict,"Drama, Horror, Animation"
+14800000,7640000,30.03,141,6.4,Obsidian Labyrinth,Drama
+34160000,17470000,48.06,111,5.6,Lost Circuit,"Horror, Family"
+4570000,3540000,14.82,93,5.5,The Obsidian Tempest,Horror
+148480000,585440000,49.98,89,5.9,Neon Paradox,"Fantasy, Comedy"
+34340000,64570000,20.48,112,6.3,Wicked Kingdom: Descent,"Drama, Mystery"
+14940000,10930000,21.5,81,5.3,Hollow Monarch: Protocol,Horror
+10390000,4160000,19.29,98,6.2,Electric Verdict,"Comedy, Drama"
+29170000,17030000,42.63,105,7.2,Frozen Meridian,"Crime, Science Fiction"
+34690000,21250000,36.35,124,8.3,Silver Voyage,Drama
+26990000,7860000,33.4,109,5.5,Lost Verdict: Chronicles,Thriller
+30680000,16370000,46.67,124,6.1,Neon Voyage,Comedy
+18300000,4300000,62.52,74,7.4,The Pale Labyrinth,"Animation, Crime"
+41640000,17570000,56.53,129,6.7,Crimson Winter,"Fantasy, Crime"
+17020000,13260000,36.14,96,7.9,Bright Rhythm,Drama
+36840000,9470000,34.41,92,6.1,Wicked Labyrinth,Drama
+4920000,3260000,39.31,88,5.0,Bright Solstice: Chronicles,"Horror, Crime, Mystery"
+44530000,108810000,61.08,98,8.3,Deep Winter,"Animation, Thriller, Science Fiction"
+69390000,351250000,66.09,139,8.3,The Bright Witness,"Science Fiction, Crime"
+6860000,4750000,39.89,84,5.4,Restless Meridian,"Horror, Drama"
+26330000,101540000,41.82,96,8.5,The Golden Harbor,"Romance, Adventure"
+18370000,12610000,35.88,152,7.1,Glass Echo,"Drama, Comedy, Romance"
+44610000,116400000,65.53,121,5.5,Lost Passage,Science Fiction
+5180000,2930000,47.81,113,6.5,Neon Alliance,Drama
+16300000,7580000,41.42,92,5.6,Shadow Signal,"Thriller, Action"
+45720000,58340000,51.38,115,5.9,The Dark Crown,Fantasy
+17390000,14870000,55.66,99,6.3,Final Tempest,"Crime, Comedy, Adventure"
+32290000,9160000,50.73,101,7.3,Deep Echo: Reckoning,"Family, Horror"
+45390000,135850000,47.45,101,6.7,Emerald Requiem,"Fantasy, Horror, Action"
+27100000,25520000,40.41,109,8.2,Parallel Winter,Drama
+28590000,13860000,48.56,92,7.2,Neon Legacy,"Comedy, Drama, Action"
+8450000,6510000,4.35,88,7.6,The Restless Cipher,Documentary
+13580000,6080000,58.09,147,7.7,The Last Tempest,"Crime, Action"
+40220000,34570000,24.0,94,5.9,The Golden Current,"Romance, Adventure"
+37760000,21650000,18.06,84,7.5,The Iron Monarch,Comedy
+10170000,2320000,58.21,132,5.9,Quiet Horizon,Fantasy
+29750000,17970000,29.49,149,4.7,Paper Crown,"Fantasy, Comedy"
+31860000,116700000,42.5,100,7.5,Neon Mirage,Animation
+123450000,417460000,55.35,127,6.5,The Pale Requiem,"Action, Crime"
+4490000,2770000,19.7,91,7.0,Glass Ashes,Documentary
+92920000,35300000,41.69,125,6.1,Midnight Bridge,"Action, Comedy, Thriller"
+0,15430000,37.84,112,6.2,The Sacred Protocol,"Thriller, Science Fiction, Adventure"
+82120000,39960000,71.64,118,7.2,Blue Empire,Action
+137980000,131080000,55.22,127,,The Crimson Current,Thriller
+64270000,176120000,60.24,121,6.8,Obsidian Ashes,"Action, Thriller"
+260000000,324520000,73.68,140,6.7,Final Solstice,"Fantasy, Comedy"
+36290000,29090000,49.72,113,4.8,Parallel Protocol,Action
+109080000,42730000,60.32,145,7.0,Blue Echo,
+33920000,110180000,39.02,85,8.2,Glass Threshold,"Family, Thriller"
+138850000,424900000,82.33,104,7.4,Red Signal,"Action, Adventure, Mystery"
+8160000,4660000,39.07,124,6.0,Amber Drifter,"Thriller, Drama"
+45560000,13530000,31.21,137,6.3,Crimson Empire,"Crime, Drama"
+11130000,20580000,51.86,122,7.2,The Electric Frontier,"Mystery, Horror, Adventure"
+19930000,9610000,2.1,129,6.6,The Shadow Legacy,Mystery
+7910000,2300000,35.31,126,5.7,High Meridian: Reckoning,"Drama, Science Fiction"
+55180000,30760000,42.0,129,7.1,The Frozen Meridian,"Crime, Thriller"
+21700000,67070000,34.09,101,5.8,Final Canyon: Reloaded,"Horror, Fantasy"
+135260000,436450000,81.32,109,5.8,The Parallel Paradox,"Family, Comedy"
+21590000,17140000,23.47,113,6.2,The Third Beacon,"Crime, Horror"
+104350000,45140000,41.84,101,6.8,Hidden Vanguard,Action
+15560000,5490000,21.04,121,7.0,Shattered Legacy,Romance
+24940000,91430000,46.89,143,6.4,Pale Mirage: Unbound,"Drama, Action"
+48270000,21200000,44.66,121,6.8,The Iron Circuit,"Drama, Action"
+163150000,518190000,72.23,109,7.3,Endless Legacy,Fantasy
+32140000,15860000,32.24,87,5.5,Dark Protocol,"Family, Comedy, Thriller"
+14590000,29560000,23.33,82,7.8,Hidden Echo,"Documentary, Drama"
+19500000,2340000,42.02,122,7.9,Sacred Horizon: Unbound,"Mystery, Comedy"
+134070000,97390000,46.22,117,5.6,Distant Crown,Adventure
+12430000,4680000,9.06,140,6.1,Wicked Paradox,"Crime, Comedy"
+95500000,415470000,72.34,127,7.4,Last Cipher: Zero,Science Fiction
+19380000,46770000,44.23,112,6.1,The Paper Paradox,Thriller
+25850000,18530000,19.77,120,7.5,Quiet Voyage: Rising,Drama
+13200000,8470000,27.17,111,6.9,Lost Crown,Crime
+13170000,42160000,57.61,126,6.7,Solar Monarch,Drama
+18520000,17590000,30.42,117,5.5,Hollow Beacon,"Crime, Animation"
+55470000,42030000,39.09,131,5.5,Iron Meridian,"Action, Drama"
+6780000,3030000,37.81,110,7.2,Sacred Witness,"Drama, Action, Horror"
+62600000,40530000,63.23,136,6.9,Velvet Solstice: Chronicles,"Thriller, Fantasy"
+70230000,12470000,67.22,101,7.3,Pale Signal,"Family, Comedy, Fantasy"
+6460000,2860000,31.89,101,5.4,Shattered Requiem,Horror
+6310000,3400000,47.36,108,5.5,Hidden Horizon,"Comedy, Thriller"
+7220000,9570000,55.3,122,7.0,Paper Tempest: Descent,Horror
+18920000,30290000,63.78,154,7.3,The Bright Protocol,"Science Fiction, Animation"
+36600000,73880000,46.58,115,5.9,Blue Voyage,"Fantasy, Drama"
+14350000,6400000,25.87,106,6.3,Crimson Vanguard,"Horror, Action"
+48920000,55590000,62.81,114,6.6,Fallen Drifter,"Action, Adventure, Family"
+148900000,84600000,61.88,101,6.7,The Sacred Shadow,Fantasy
+2230000,1160000,22.31,106,6.2,Dark Shadow,"Documentary, Mystery"
+50230000,162270000,69.89,122,6.5,Wicked Frontier,"Action, Crime, Mystery"
+42670000,30350000,38.36,112,6.0,The Red Harbor,"Comedy, Family, Fantasy"
+43890000,22040000,56.41,114,7.4,Obsidian Monarch: Aftermath,Adventure
+5560000,1350000,18.56,130,6.8,Lost Empire,Drama
+19900000,17910000,47.03,113,7.0,Shadow Ashes,"Fantasy, Adventure"
+55190000,35980000,41.3,103,6.2,Restless Passage,"Thriller, Animation, Romance"
+79000000,23740000,73.7,149,8.2,Solar Chronicle,"Drama, Mystery, Comedy"
+42080000,14820000,34.6,106,5.3,Blue Vanguard,"Comedy, Drama, Documentary"
+94580000,335920000,58.06,123,7.2,Neon Solstice,Fantasy
+16620000,13740000,20.31,126,6.8,Lost Shadow,Drama
+38770000,36830000,30.55,89,6.1,Bright Solstice,Thriller
+22840000,8370000,18.68,94,6.5,The Solar Monarch,Thriller
+15320000,61690000,28.93,123,5.8,Emerald Witness,"Mystery, Drama"
+5110000,3980000,34.89,,5.4,Last Requiem,Horror
+22250000,37730000,48.36,93,6.7,The Bright Frontier,"Comedy, Thriller, Horror"
+12850000,5650000,30.03,91,7.4,Golden Shadow,"Romance, Action"
+44370000,134740000,43.9,120,6.1,Silent Shadow: Unbound,Comedy
+62510000,42140000,37.11,95,5.9,Quiet Witness: Origins,Comedy
+13480000,0,23.76,129,6.0,Broken Rhythm,Thriller
+31560000,3790000,44.37,110,5.3,Broken Valley: Rising,Thriller
+89200000,52440000,51.47,105,6.5,Restless Beacon,Science Fiction
+14890000,11050000,33.87,102,7.3,Glass Harbor,"Drama, Animation"
+2170000,1260000,27.65,74,6.0,Deep Voyage,"Documentary, Comedy"
+41760000,163200000,68.47,126,7.3,Last Harbor,"Fantasy, Horror, Thriller"
+14040000,39330000,24.47,130,5.9,Electric Valley,"Romance, Horror"
+12830000,7040000,35.26,154,8.2,Hidden Drifter: Descent,"Drama, Fantasy"
+4880000,2080000,18.81,105,8.2,The Paper Empire,"Documentary, Mystery, Comedy"
+57120000,136500000,48.68,115,7.5,Amber Requiem,Adventure
+17870000,9520000,54.23,128,6.4,Cold Solstice,"Science Fiction, Horror, Drama"
+10790000,6010000,26.48,92,6.3,The Glass Current,Horror
+98120000,249520000,59.49,129,6.4,Cold Orbit,Romance
+30060000,14970000,28.31,145,6.4,Shattered Passage,Drama
+19940000,11650000,30.05,79,6.5,The Third Canyon,Comedy
+33530000,13410000,40.14,114,5.6,The Amber Crown,Comedy
+22310000,78220000,66.58,117,7.6,Final Circuit,"Adventure, Family, Science Fiction"
+61930000,31350000,51.91,124,5.8,The Red Legacy,"Action, Family"
+64190000,73870000,56.86,115,7.0,The Final District,"Animation, Drama"
+1690000,820000,18.21,119,7.4,Glass Paradox,
+1240000,470000,7.02,92,5.7,Silver Valley,Documentary
+41260000,10370000,47.77,133,7.1,The Solar Bridge,"Drama, Fantasy"
